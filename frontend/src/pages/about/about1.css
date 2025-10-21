@@ -1,0 +1,53 @@
+.about-container {
+  background-size: cover;
+  background-position: center;
+  padding: 60px 20px;
+  color: black;
+  text-align: center;
+  height: 100vh;
+}
+
+.about-container h1 {
+  font-size: 2.5em;
+  margin-bottom: 20px;
+}
+
+.about-container p {
+  font-size: 1.2em;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.about-section {
+  margin-bottom: 20px;
+}
+
+.about-section h2 {
+  font-size: 1.5em;
+  margin-top: 20px;
+  text-transform: uppercase;
+}
+
+.about-container ul {
+  list-style: none;
+  padding: 0;
+}
+
+.about-container li {
+  font-size: 1.2em;
+  margin: 10px 0;
+}
+
+.about-img {
+  width: 80%;
+  height: auto;
+  margin-top: 20px;
+  border-radius: 10px;
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+.about-section p,
+.about-section ul {
+  font-size: 1.1em;
+  line-height: 1.6;
+}

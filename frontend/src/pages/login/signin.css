@@ -1,0 +1,144 @@
+/* Full-Screen Background */
+.auth-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(
+      to right,
+      rgba(34, 193, 195, 0.8),
+      rgba(253, 187, 45, 0.8)
+    ),
+    url("https://source.unsplash.com/1600x900/?farmer,agriculture");
+  background-size: cover;
+  background-position: center;
+  backdrop-filter: blur(8px);
+}
+
+/* Login Card */
+.auth-card {
+  background: rgba(255, 255, 255, 0.95);
+  padding: 2.5rem;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  width: 350px;
+  text-align: center;
+  animation: fadeIn 0.6s ease-in-out;
+}
+
+/* Fade-in Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Title */
+.auth-title {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 2rem;
+  color: blue;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  /* font-family: sans-serif; */
+  font-family: 'Mona Sans', sans-serif !important;
+}
+
+/* Phone number input and Send OTP button wrapper */
+.phone-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+  gap: 10px;
+}
+
+/* Input Field */
+.auth-input {
+  flex: 1;
+  padding: 1rem;
+  border: 2px solid #ccc;
+  border-radius: 10px;
+  font-size: 1.1rem;
+  background: #f9f9f9;
+  transition: all 0.3s ease-in-out;
+  box-sizing: border-box;
+}
+
+.auth-input:focus {
+  border-color: #28a745;
+  box-shadow: 0 0 10px rgba(40, 167, 69, 0.3);
+  outline: none;
+  background: white;
+}
+
+/* Send OTP Button */
+.send-otp-button {
+  padding: 1rem;
+  background-color: #28a745;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+  white-space: nowrap;
+}
+
+.send-otp-button:hover {
+  background-color: #218838;
+}
+
+/* Login Button */
+.auth-button {
+  width: 100%;
+  background: #28a745;
+  color: white;
+  padding: 1rem;
+  font-size: 1.2rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+  box-shadow: 0 5px 15px rgba(40, 167, 69, 0.4);
+  margin-top: 1rem;
+}
+
+.auth-button:hover {
+  background: #218838;
+  transform: scale(1.05);
+}
+
+/* Error Message */
+.loginError {
+  color: red;
+  font-size: 0.9rem;
+  text-align: left;
+  margin: -0.5rem 0 0.5rem 0;
+}
+/* OTP Input Styling */
+.otp-input {
+  width: 100%;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  border: 2px solid #ccc;
+  border-radius: 10px;
+  font-size: 1.1rem;
+  background: #f9f9f9;
+  transition: all 0.3s ease-in-out;
+  box-sizing: border-box;
+}
+
+.otp-input:focus {
+  border-color: #28a745;
+  box-shadow: 0 0 10px rgba(40, 167, 69, 0.3);
+  outline: none;
+  background: white;
+}

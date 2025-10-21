@@ -1,0 +1,31 @@
+.loginTitle {
+  font-size: 50px;
+}
+.loginForm {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+}
+.loginForm > label {
+  margin: 10px 0;
+  font-weight: 550;
+  font-size: 17px;
+}
+.loginInput {
+  padding: 10px;
+  background-color: white;
+  border: none;
+  width: 230px;
+  border-radius: 10px;
+}
+.loginButton {
+  margin-top: 30px;
+  margin-left: 30px;
+  cursor: pointer;
+  background-color: rgb(185, 56, 56);
+  border: none;
+  color: white;
+  border-radius: 10px;
+  padding: 10px;
+  width: 180px;
+}

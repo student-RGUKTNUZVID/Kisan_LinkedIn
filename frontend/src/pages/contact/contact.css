@@ -1,0 +1,105 @@
+.contact-page {
+  /* font-family: "Segoe UI", sans-serif; */
+  font-family: 'Mona Sans', sans-serif !important;
+  padding: 40px 20px;
+  background-color: #f9f9f9;
+  color: #333;
+}
+
+/* Contact Info Section */
+.contact-box {
+  background-color: #ffece1;
+  border-radius: 20px;
+  padding: 30px;
+  margin-bottom: 40px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  display: flex;
+  justify-content: center; /* Center the content horizontally */
+  align-items: center; /* Center the items vertically */
+  gap: 30px;
+  height: 200px;
+  /* background-color: green; */
+  margin: 20px 70px;
+
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 30%; /* Ensure they take up equal space */
+  justify-content: center; /* Center the content inside each item */
+}
+
+.icon {
+  font-size: 24px;
+  color: #ff007a;
+  margin-top: 5px;
+}
+
+.contact-item h4 {
+  color: #1a0dab;
+  margin-bottom: 5px;
+  font-size: 18px;
+}
+
+.contact-item p {
+  margin: 0;
+  font-size: 16px;
+}
+
+/* FAQ Section */
+.faq-box {
+  background-color: white;
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  /* background-color: red; */
+  margin: 30px 70px;
+  margin-top: 60px;
+}
+
+.faq-box h2 {
+  color: #1a0dab;
+  font-size: 24px;
+  margin-bottom: 25px;
+}
+
+.faq-item {
+  border-top: 1px solid #ddd;
+  padding: 15px 0;
+}
+
+.faq-question {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  gap: 10px;
+}
+
+.icon-toggle {
+  color: #ff007a;
+}
+
+.faq-question h4 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.faq-answer {
+  margin-top: 10px;
+  font-size: 15px;
+  color: #444;
+}
+
+@media (max-width: 768px) {
+  .contact-box,
+  .faq-box {
+    padding: 20px;
+  }
+
+  .faq-box h2 {
+    font-size: 20px;
+  }
+}

@@ -1,0 +1,15 @@
+
+@font-face {
+    font-family: 'Mona Sans';
+    src: url('/home/nayeem/Desktop/nayeem/projects/farmers_linkdin/frontend/public/fonts/Mona-Sans.woff2') format('woff2');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+  }
+
+  body {
+    font-family: 'Mona Sans', sans-serif !important;
+  }
+
+
+

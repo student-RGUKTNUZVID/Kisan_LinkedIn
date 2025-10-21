@@ -1,0 +1,90 @@
+.ourServices {
+  background-size: cover;
+  background-position: center;
+  padding: 30px 20px;
+  color: white;
+  background: linear-gradient(to bottom, #f9f9f9, #e6e6e6); /* Soft gradient */
+  color: #333; /* Darker text for contrast */
+}
+
+.ourServicesContent {
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+  padding: 30px;
+  border-radius: 10px;
+}
+
+.servicesTitle {
+  font-size: 36px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.servicesSubtitle {
+  font-size: 18px;
+  margin-bottom: 20px;
+  font-weight: 300;
+}
+
+.servicesSection {
+  font-weight: 500;
+  margin: 40px 0;
+}
+
+.servicesHeading {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.servicesList {
+  list-style: none;
+  padding: 0;
+  font-size: 18px;
+}
+
+.servicesItem {
+  margin-bottom: 10px;
+}
+
+.ctaSection {
+  margin-top: 30px;
+  font-weight: 500;
+}
+
+.ctaButton {
+  padding: 10px 20px;
+  background-color: #28a745;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.ctaButton:hover {
+  background-color: #218838;
+}
+
+@media (max-width: 768px) {
+  .servicesTitle {
+    font-size: 28px;
+  }
+
+  .servicesSubtitle {
+    font-size: 16px;
+  }
+
+  .servicesHeading {
+    font-size: 24px;
+  }
+
+  .servicesItem {
+    font-size: 16px;
+  }
+
+  .ctaButton {
+    font-size: 16px;
+  }
+}

@@ -1,0 +1,201 @@
+/* Main Container */
+.main {
+  background-color: #f7f1f1;
+  width: 100%;
+  padding: 10px 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+}
+
+/* Section Wrapper */
+.welcome {
+  /* background-color: red !important; */
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+  width: 90vw; /* Ensures dynamic width */
+  max-width: 1000px; /* Expands layout */
+  gap: 20px;
+  flex-wrap: wrap; /* Allows responsiveness */
+}
+.top-section{
+  margin-top: 30px;
+}
+
+/* Reverse Layout for Alternating Sections */
+.welcome.reverse {
+  flex-direction: row-reverse;
+}
+
+/* Text Styling */
+.text {
+  flex: 1;
+  min-width: 300px; /* Prevents text from shrinking too much */
+}
+
+.title {
+  font-size: 2vw; /* Scales with screen */
+  font-weight: bold;
+  color: #003366;
+  margin-bottom: 10px;
+}
+
+.description {
+  font-size: 1.2vw; /* Scales text */
+  color: #555;
+  line-height: 1.5;
+}
+
+.highlight {
+  font-weight: bold;
+}
+
+/* Image Styling */
+.image {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.img {
+  width: 60%; /* Auto scales */
+  max-width: 450px;
+  height: auto;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+/* Our Values Section */
+.values-section {
+  text-align: center;
+  padding: 50px 0;
+  background-color: #ffffff;
+  width: 90vw; /* Expands width */
+  max-width: 1300px;
+  margin-bottom:30px;
+  border-radius: 15px;
+}
+
+.values-title {
+  font-size: 2.5vw; /* Scales with screen */
+  font-weight: bold;
+  color: #003366;
+  margin-bottom: 30px;
+}
+
+.values-container {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  flex-wrap: wrap;
+}
+
+.value-item {
+  text-align: center;
+  max-width: 200px;
+}
+
+.value-icon {
+  width: 10vw; /* Scales dynamically */
+  max-width: 120px;
+  height: auto;
+  margin-bottom: 15px;
+}
+.value-icon1 {
+  width: 10vw; /* Scales dynamically */
+  max-width: 100px;
+  height: auto;
+  margin-bottom: 15px;
+}
+
+.value-item h3 {
+  font-size: 1.8vw;
+  font-weight: bold;
+  color: #003366;
+}
+
+.value-item p {
+  font-size: 1.2vw;
+  color: #555;
+}
+
+/* Footer Adjustments */
+.footer {
+  background-color: #001f3f;
+  color: white;
+  padding: 40px 20px;
+  font-family: "Josefin Sans", sans-serif;
+  width: 100%;
+  box-sizing: border-box;
+  overflow-x: hidden;
+}
+
+.footer-bottom {
+  text-align: center;
+  padding: 15px;
+  width: 100%;
+}
+
+/* 🔹 Responsive Adjustments */
+@media (max-width: 1024px) {
+  .welcome {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    width: 95vw;
+  }
+
+  .welcome.reverse {
+    flex-direction: column;
+  }
+
+  .text {
+    padding: 15px 0;
+  }
+
+  .img {
+    width: 80%;
+    max-width: 350px;
+  }
+
+  .values-title {
+    font-size: 22px;
+  }
+
+  .value-item h3 {
+    font-size: 18px;
+  }
+
+  .value-item p {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 768px) {
+  .title {
+    font-size: 20px;
+  }
+
+  .description {
+    font-size: 14px;
+  }
+
+  .values-title {
+    font-size: 20px;
+  }
+
+  .value-item h3 {
+    font-size: 16px;
+  }
+
+  .value-item p {
+    font-size: 13px;
+  }
+}
