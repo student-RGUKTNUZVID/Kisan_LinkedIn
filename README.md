@@ -12,7 +12,7 @@ Make sure you have the following installed on your system:
 ## Clone the Repository
 
 ```sh
-git clone https://github.com/pydi1/farmers_linkdin.git
+git clone https://github.com/student-RGUKTNUZVID/Kisan_LinkedIn.git
 cd farmers_linkdin
 ```
 
